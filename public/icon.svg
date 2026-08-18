@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" fill="#12162B"/>
+  <!-- Two overlapping circles with a differential branch chord -->
+  <circle cx="210" cy="256" r="130" stroke="#F2F0E9" stroke-width="16" stroke-opacity="0.75"/>
+  <circle cx="302" cy="256" r="130" stroke="#F2F0E9" stroke-width="16" stroke-opacity="0.75"/>
+  <!-- Intersection zone in Oxblood -->
+  <path d="M256 150 C276 186 288 220 288 256 C288 292 276 326 256 362 C236 326 224 292 224 256 C224 220 236 186 256 150 Z" fill="#7A2634"/>
+</svg>
